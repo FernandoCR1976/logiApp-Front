@@ -1,4 +1,5 @@
 import React, {useState} from "react";
+import './App.css';
 
 const App = ()=>{
   const [email,setEmail] = useState('');
@@ -88,7 +89,7 @@ const App = ()=>{
 
           </form>
           {message && (
-              <div className={`message-box ${message.includes('exitosamente') ?  'success' : 'error'}`}>
+              <div className={`message-box ${message.includes('correctamente') ?  'success' : 'error'}`}>
 
               </div>
 
