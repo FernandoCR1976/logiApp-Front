@@ -12,13 +12,13 @@ const App = ()=>{
     setLoading(true);
     setMessage('');
 
-    const endpoint = isLoginMode ? 'api/login' : 'api/register';
+    const endpoint = isLoginMode ? 'login' : 'register';
     const url = `http://localhost:3001/${endpoint}`;
 
     try {
       const response = await fetch(url,{
         method: 'POST',
-        headers: { 'Content-Type': 'aplication/json'},
+        headers: { 'Content-Type': 'application/json'},
         body: JSON.stringify({email,password}),
       });
       const data = await response.json();
